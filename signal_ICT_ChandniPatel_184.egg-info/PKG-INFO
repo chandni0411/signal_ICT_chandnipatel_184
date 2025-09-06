@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: signal_ICT_ChandniPatel_184
+Version: 0.1
+Summary: Custom package for signal generation and operations
+Author: Chandni Patel
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+This package contains basic signals (unit step, impulse, ramp), trigonometric signals, and operations like shift, scale, addition, multiplication.
